@@ -63,20 +63,6 @@ HerWorld SENSE is a dedicated section focused on discreet support and online har
 
 ---
 
-## ♡ Application Preview
-
-Screenshots will be added here.
-
-Create a `screenshots` folder in the project root and add your app screenshots.
-
-Suggested screenshots:
-
-- Dashboard
-- HerWorld SENSE
-- Silent Signal
-- Pattern Recognition
-
----
 
 
 ## ♡ Project Structure
