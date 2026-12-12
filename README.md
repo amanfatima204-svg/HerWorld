@@ -1,324 +1,299 @@
-\# HerWorld ♡
+&#x20;\<div align="center">
 
+\<img src="[https://capsule-render.vercel.app/api?type=soft&color=0\:FFF0F5,50\:F3EAF8,100\:E8D8EE&height=190&section=header&text=HerWorld%20%E2%99%A1&fontSize=55&fontColor=A94E75&fontAlignY=42&desc=Your%20Space.%20Your%20Safety.%20Your%20Voice.&descSize=16&descColor=805A86&descAlignY=68](https://capsule-render.vercel.app/api?type=soft\&color=0\:FFF0F5,50\:F3EAF8,100\:E8D8EE\&height=190\&section=header\&text=HerWorld%20%E2%99%A1\&fontSize=55\&fontColor=A94E75\&fontAlignY=42\&desc=Your%20Space.%20Your%20Safety.%20Your%20Voice.\&descSize=16\&descColor=805A86\&descAlignY=68)" width="100%" alt="HerWorld banner"/>
 
+\<br/>
 
-\*\*Your world. Your safety. Your freedom.\*\*
+A women-focused mobile safety application bringing together personal safety tools, trusted contacts, and digital harassment awareness.
 
+\<br/>
 
+\<img src="[https://img.shields.io/badge/REACT%20NATIVE-D76D91?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/REACT%20NATIVE-D76D91?style=for-the-badge\&logo=react\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/EXPO-9B7BB5?style=for-the-badge&logo=expo&logoColor=white](https://img.shields.io/badge/EXPO-9B7BB5?style=for-the-badge\&logo=expo\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/SUPABASE-72A98D?style=for-the-badge&logo=supabase&logoColor=white](https://img.shields.io/badge/SUPABASE-72A98D?style=for-the-badge\&logo=supabase\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/SAFETY%20%26%20ACCESSIBILITY-E8B4C8?style=for-the-badge](https://img.shields.io/badge/SAFETY%20%26%20ACCESSIBILITY-E8B4C8?style=for-the-badge)" />
 
-HerWorld is a mobile application concept designed to support women's safety through emergency assistance demonstrations, trusted contacts, location awareness, and tools for documenting online harassment.
+\<br/>\<br/>
 
+[About](#-about-herworld) · [Features](#-features) · [HerWorld SENSE](#-herworld-sense) · [Tech Stack](#-technology-stack) · [Setup](#-getting-started)
 
+\</div>
 
-Developed as a technology project for the \*\*Safety \& Accessibility\*\* track.
+---
 
+\<h2 align="center">✿ ABOUT HERWORLD\</h2>
 
+HerWorld is a mobile application focused on women's safety and digital well-being. It brings together essential safety tools, location awareness, trusted contacts, and digital harassment documentation in one accessible space.
 
-\## The Problem
+The idea is simple: create a supportive digital space where users can record incidents, access safety features, and become more aware of recurring patterns of online harassment.
 
+\<table> \<tr> \<td align="center" width="50%">
 
+**♡ Personal Safety**
 
-Women and girls can face safety concerns both in physical environments and online. Access to trusted support, incident documentation, and awareness tools can help people respond to these challenges.
+Tools for safety alerts, trusted contacts, and location awareness.
 
+\</td>
+\<td align="center" width="50%">
 
+**✿ Digital Well-being**
 
-HerWorld brings several safety-focused tools together in one mobile application.
+Tools to document online harassment and explore recurring patterns.
 
+\</td>
+\</tr>
+\</table>
 
+---
 
-\## Features
+\<h2 align="center">♡ FEATURES\</h2>
 
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
+\<h3>♡ SOS Demo\</h3>
 
-\### 1. User Authentication
+Records a safety alert with available location information.
 
-\- User registration and login.
+\<h3>✿ Shake Detection\</h3>
 
-\- Supabase authentication.
+Detects a shaking gesture and asks for confirmation before recording a demo alert.
 
-\- Password reset functionality.
+\<h3>♡ Trusted Contacts\</h3>
 
-\- Persistent login sessions.
+Save and manage trusted contacts through your account.
 
+\<h3>✿ Location Awareness\</h3>
 
+Access device location with user permission.
 
-\### 2. SOS \& Safety Support
+\</td> \<td width="50%" valign="top">
 
-\- SOS demonstration flow.
+\<h3>♡ Alert History\</h3>
 
-\- Shake detection demonstration.
+Review previously recorded safety alerts.
 
-\- Location retrieval with user permission.
+\<h3>✿ Authentication\</h3>
 
-\- Trusted contacts management.
+Register, log in, and manage your account.
 
-\- Alert history.
+\<h3>♡ Screenshot Documentation\</h3>
 
+Attach screenshots when documenting online harassment incidents.
 
+\<h3>✿ Pattern Analysis\</h3>
 
-\### 3. Location Awareness
+Explore similarities between recorded incidents using text-based analysis.
 
-\- Displays location information using maps.
+\</td>
+\</tr>
+\</table>
 
-\- Retrieves location only when requested.
+---
 
-\- Demonstrates a simulated live-location experience.
+\<h2 align="center">✧ HERWORLD SENSE\</h2>
 
+HerWorld SENSE is a dedicated section focused on discreet support and online harassment awareness.
 
+\<table> \<tr> \<td align="center" width="33%">
 
-\### 4. HerWorld SENSE
+\<h3>♡ Silent Signal\</h3>
 
+Choose a discreet support message and record a signal event with available location information.
 
+\</td>
+\<td align="center" width="33%">
 
-HerWorld SENSE focuses on harassment-related support through two features:
+\<h3>✿ Pattern Recognition\</h3>
 
+Document online harassment incidents with descriptions and screenshot attachments.
 
+\</td>
+\<td align="center" width="33%">
 
-\*\*Silent Signal\*\*
+\<h3>♡ Pattern Analysis\</h3>
 
-\- Provides discreet support-signal options.
+Compare incident descriptions to explore potential similarities and repeated patterns.
 
-\- Offers different assistance messages.
+\</td>
+\</tr>
+\</table>
 
-\- Allows optional location inclusion with permission.
+---
 
+\<h2 align="center">✿ TECHNOLOGY STACK\</h2>
 
+\<div align="center">
 
-\*\*Pattern Recognition\*\*
+|     Technology    | Purpose                               |
+| :---------------: | ------------------------------------- |
+|    React Native   | Mobile application development        |
+|        Expo       | Development and device testing        |
+|     JavaScript    | Application logic                     |
+|      Supabase     | Authentication, database, and storage |
+|  React Navigation | Screen navigation                     |
+|   Expo Location   | Location access                       |
+|    Expo Sensors   | Shake detection                       |
+| React Native Maps | Map display                           |
+| Expo Image Picker | Screenshot selection                  |
+|    AsyncStorage   | Local session storage                 |
 
-\- Allows users to document online harassment incidents.
+\</div>
 
-\- Supports screenshot selection and private evidence storage.
+---
 
-\- Records incident details for later review.
+\<h2 align="center">♡ APPLICATION PREVIEW\</h2>
 
-\- Identifies possible repeated patterns using text similarity and frequency-based analysis.
+\<div align="center">
 
+*Screenshots coming soon.*
 
+Add your app screenshots inside a `screenshots` folder and update the image paths below.
 
-\## Technology Stack
+\</div>
 
+\<table>
+\<tr>
+\<td align="center" width="50%">
 
+**Dashboard**
 
-\- React Native
+\<img src="screenshots/dashboard.png" width="220" alt="HerWorld dashboard"/>
 
-\- Expo SDK 58
+\</td>
+\<td align="center" width="50%">
 
-\- JavaScript
+**HerWorld SENSE**
 
-\- React Navigation
+\<img src="screenshots/herworld-sense.png" width="220" alt="HerWorld SENSE screen"/>
 
-\- Supabase Authentication
+\</td>
+\</tr>
+\<tr>
+\<td align="center" width="50%">
 
-\- Supabase PostgreSQL Database
+**Silent Signal**
 
-\- Supabase Storage
+\<img src="screenshots/silent-signal.png" width="220" alt="Silent Signal screen"/>
 
-\- Expo Location
+\</td>
+\<td align="center" width="50%">
 
-\- Expo Sensors
+**Pattern Recognition**
 
-\- React Native Maps
+\<img src="screenshots/pattern-recognition.png" width="220" alt="Pattern Recognition screen"/>
 
-\- Expo Image Picker
+\</td>
+\</tr>
+\</table>
 
-\- AsyncStorage
+---
 
+\<h2 align="center">✧ GETTING STARTED\</h2>
 
-
-\## Important Prototype Limitations
-
-
-
-HerWorld is a hackathon prototype. Some functions demonstrate intended workflows rather than providing real-world emergency services.
-
-
-
-\- SOS and shake alerts are demonstrations; they do not dispatch emergency services.
-
-\- Silent Signal records a simulated support event; it does not send real SMS or WhatsApp messages.
-
-\- Live-location updates are simulated and do not provide continuous background tracking.
-
-\- Pattern Recognition uses a baseline text-similarity approach, including TF-IDF and cosine similarity. It is not a trained machine-learning model.
-
-\- The application does not replace official emergency services or professional support.
-
-
-
-\## Getting Started
-
-
-
-\### Requirements
-
-
-
-\- Node.js and npm
-
-\- Expo-compatible development environment
-
-\- Expo Go for testing on a compatible device
-
-\- A Supabase project
-
-
-
-\### Installation
-
-
-
-Clone the repository:
-
-
+### 1. Clone the repository
 
 ```bash
-
-git clone YOUR\_GITHUB\_REPOSITORY\_URL
-
+git clone https://github.com/amanfatima204-svg/HerWorld.git
 ```
 
-
-
-Navigate into the project:
-
-
+### 2. Navigate to the project
 
 ```bash
-
-cd herworld
-
+cd HerWorld
 ```
 
-
-
-Install dependencies:
-
-
+### 3. Install dependencies
 
 ```bash
-
 npm install
-
 ```
 
+### 4. Configure environment variables
 
-
-\### Environment Configuration
-
-
-
-Create a `.env` file in the project root.
-
-
-
-Add your own Supabase project credentials:
-
-
+Create a `.env` file in the project root:
 
 ```env
-
-EXPO\_PUBLIC\_SUPABASE\_URL=YOUR\_SUPABASE\_PROJECT\_URL
-
-EXPO\_PUBLIC\_SUPABASE\_ANON\_KEY=YOUR\_SUPABASE\_PUBLISHABLE\_OR\_ANON\_KEY
-
+EXPO_PUBLIC_SUPABASE_URL=your_supabase_project_url
+EXPO_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_or_publishable_key
 ```
 
+Use your own Supabase project credentials. Do not upload your actual `.env` file to GitHub.
 
-
-Never commit your actual `.env` file or any service-role keys.
-
-
-
-\### Run the Application
-
-
+### 5. Start the application
 
 ```bash
-
 npx expo start
-
 ```
 
+Open the project using Expo Go on a compatible device.
 
+---
 
-Scan the Expo QR code using Expo Go on a compatible device.
-
-
-
-\## Project Structure
-
-
+\<h2 align="center">♡ PROJECT STRUCTURE\</h2>
 
 ```text
-
-herworld/
-
+HerWorld/
+│
 ├── assets/
-
 ├── lib/
-
 │   └── supabase.js
-
+│
 ├── screens/
-
 │   ├── WelcomeScreen.js
-
 │   ├── LoginScreen.js
-
 │   ├── RegisterScreen.js
-
 │   ├── DashboardScreen.js
-
 │   ├── ContactsScreen.js
-
 │   ├── LocationScreen.js
-
-│   ├── SafetyTipsScreen.js
-
 │   ├── AlertHistoryScreen.js
-
-│   ├── ProfileScreen.js
-
-│   ├── SettingsScreen.js
-
-│   ├── LiveLocationDemoScreen.js
-
+│   ├── SafetyTipsScreen.js
 │   ├── HerWorldSenseScreen.js
-
 │   ├── SilentSignalScreen.js
-
 │   ├── PatternRecognitionScreen.js
-
 │   └── PatternAnalysisScreen.js
-
+│
 ├── App.js
-
 ├── app.json
-
 ├── package.json
-
 └── README.md
-
 ```
 
+---
 
+\<h2 align="center">✿ PRIVACY & SECURITY\</h2>
 
-\## Screenshots
+- Supabase credentials are configured through environment variables.
+- The `.env` file is excluded from version control.
+- Database access is protected through Row Level Security policies.
+- Location access depends on device permissions.
+- Incident screenshots are stored in a private storage bucket.
 
+---
 
+\<h2 align="center">♡ PROTOTYPE LIMITATIONS\</h2>
 
-Application screenshots will be added here.
+HerWorld is currently a prototype.
 
+- SOS and Silent Signal events are recorded as demo events; they do not contact emergency services.
+- SMS, WhatsApp, and other external message delivery are not implemented.
+- Map movement is simulated; continuous live tracking is not provided.
+- Pattern Analysis uses text-based similarity techniques, not a trained machine-learning model.
 
+**HerWorld is not a replacement for emergency services.**
 
-\## Acknowledgements
+---
 
+\<h2 align="center">✧ ACKNOWLEDGEMENTS\</h2>
 
+Built with open-source technologies and development tools:
 
-Built with React Native, Expo, Supabase, and the open-source libraries listed in the project dependencies.
+React Native · Expo · Supabase · React Navigation · Expo Location · Expo Sensors · React Native Maps · Expo Image Picker · AsyncStorage
 
+---
 
+\<div align="center">
 
+\<img src="[https://capsule-render.vercel.app/api?type=soft&color=0\:FFF0F5,50\:F3EAF8,100\:E8D8EE&height=110&section=footer&text=Made%20with%20%E2%99%A1&fontSize=27&fontColor=A94E75](https://capsule-render.vercel.app/api?type=soft\&color=0\:FFF0F5,50\:F3EAF8,100\:E8D8EE\&height=110\&section=footer\&text=Made%20with%20%E2%99%A1\&fontSize=27\&fontColor=A94E75)" width="100%" alt="Made with love"/>
 
+**HerWorld — Your Space. Your Safety. Your Voice.**
 
+\</div>
